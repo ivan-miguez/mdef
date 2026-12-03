@@ -11,7 +11,7 @@ nav:
   - Home: index.md
   - About: about/me.md
 
- theme:
+theme:
   name: material
   custom_dir: custom_theme
   palette:
@@ -54,7 +54,7 @@ markdown_extensions:
   - footnotes
   - toc:
       permalink: true
-  - pymdownx.arithmatex
+  - pymdownx.arithmapx
   - pymdownx.betterem:
       smart_enable: all
   - pymdownx.caret
