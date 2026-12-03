@@ -1,0 +1,43 @@
+:root {
+    --mdef-green-light: #b7c9ab;
+    --mdef-green-dark: #49644f;
+
+    --bg-base: var(--mdef-green-light);
+    --md-footer-bg-color: var(--bg-base);
+    --md-footer-bg-color--dark: var(--bg-base);
+    --md-primary-fg-color: var(--bg-base);
+    --md-primary-bg-color: var(--bg-base);
+    --md-default-bg-color: var(--bg-base);
+}
+
+[data-md-color-scheme],
+[data-md-color-primary="grey"],
+html,
+body,
+.md-container,
+.md-main,
+.md-main__inner,
+.md-content,
+.md-header,
+.md-sidebar,
+.md-sidebar--primary,
+.md-sidebar--secondary,
+.md-nav,
+.md-nav__primary,
+.md-footer,
+.md-footer__inner,
+.jotform-container,
+#JotFormIFrame-253086921950360 {
+    background-color: var(--mdef-green-light);
+}
+
+.md-typeset a:hover,
+.md-nav__link:hover,
+.md-footer__link:hover,
+.md-nav__link--active,
+.md-nav__link[aria-current="page"],
+.md-nav__link[aria-current],
+.md-nav__item--active > .md-nav__link,
+.md-nav__item--active > .md-nav__link--active {
+    color: var(--mdef-green-dark);
+}
