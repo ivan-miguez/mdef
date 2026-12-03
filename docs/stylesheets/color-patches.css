@@ -1,6 +1,6 @@
 :root {
-    --mdef-green-light: #b7c9ab;
-    --mdef-green-dark: #49644f;
+    --mdef-green-light: #1D9E75;
+    --mdef-green-dark: #188160;
 
     --bg-base: var(--mdef-green-light);
     --md-footer-bg-color: var(--bg-base);
