@@ -1,24 +1,25 @@
 :root {
-    --mdef-green-light: #1D9E75;
-    --mdef-green-dark: #188160;
-
-    --bg-base: var(--mdef-green-light);
-    --md-footer-bg-color: var(--bg-base);
-    --md-footer-bg-color--dark: var(--bg-base);
-    --md-primary-fg-color: var(--bg-base);
-    --md-primary-bg-color: var(--bg-base);
-    --md-default-bg-color: var(--bg-base);
+    /* Exact colors supplied by the user. */
+    --mdef-background: #1D9E75;
+    --mdef-hover-link: #188160;
+    --bg-base: #1D9E75;
+    --md-default-bg-color: #1D9E75;
+    --md-primary-fg-color: #1D9E75;
+    --md-primary-bg-color: #1D9E75;
+    --md-footer-bg-color: #1D9E75;
+    --md-footer-bg-color--dark: #1D9E75;
 }
 
-[data-md-color-scheme],
-[data-md-color-primary="grey"],
+/* Force the site surfaces to the exact background rather than a palette tint. */
 html,
 body,
 .md-container,
 .md-main,
 .md-main__inner,
 .md-content,
+.md-content__inner,
 .md-header,
+.md-tabs,
 .md-sidebar,
 .md-sidebar--primary,
 .md-sidebar--secondary,
@@ -28,9 +29,11 @@ body,
 .md-footer__inner,
 .jotform-container,
 #JotFormIFrame-253086921950360 {
-    background-color: var(--mdef-green-light);
+    background: #1D9E75 !important;
+    background-color: #1D9E75 !important;
 }
 
+/* Keep hovered and selected links at the specified darker green. */
 .md-typeset a:hover,
 .md-nav__link:hover,
 .md-footer__link:hover,
@@ -39,5 +42,5 @@ body,
 .md-nav__link[aria-current],
 .md-nav__item--active > .md-nav__link,
 .md-nav__item--active > .md-nav__link--active {
-    color: var(--mdef-green-dark);
+    color: #188160 !important;
 }
