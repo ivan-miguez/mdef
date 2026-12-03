@@ -37,7 +37,7 @@ nav:
           - "Narratives I": 
             - "Pictorial Draft": term1/narratives-i/pictorial-draft.md
 
-     
+      
       - Term 2:
           - "Design Studio II": 
              -  "Problematize": term2/design-studio-ii/problematize.md
@@ -131,4 +131,5 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/color-patches.css
   - https://unpkg.com/material-components-web@latest/dist/material-components-web.min.css
